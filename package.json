@@ -1,0 +1,23 @@
+{
+  "name": "session-4-library-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "tsc",
+    "dev": "node --watch src/server.ts",
+    "start": "node dist/server.js",
+    "test": "npm run build && node scripts/postman.mjs"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^24.0.0",
+    "postman-cli": "1.95.0",
+    "typescript": "~5.9.3"
+  }
+}
